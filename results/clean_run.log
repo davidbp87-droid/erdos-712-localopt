@@ -1,0 +1,220 @@
+vars 146996 t 1.8
+cons (0, 0, 4, 3) uniq 20364 t 8.2
+cons (0, 0, 5, 2) uniq 13128 t 11.9
+cons (0, 0, 6, 1) uniq 5096 t 15.9
+cons (0, 0, 7, 0) uniq 1044 t 20.4
+cons (0, 1, 3, 3) uniq 69320 t 23.8
+cons (0, 1, 4, 2) uniq 55472 t 27.1
+cons (0, 1, 5, 1) uniq 24416 t 30.5
+cons (0, 1, 6, 0) uniq 5096 t 34.6
+cons (0, 2, 3, 2) uniq 104160 t 37.6
+cons (0, 2, 4, 1) uniq 55472 t 41.0
+cons (0, 2, 5, 0) uniq 13128 t 44.7
+cons (0, 3, 2, 2) uniq 104160 t 48.1
+cons (0, 3, 3, 1) uniq 71552 t 51.3
+cons (0, 3, 4, 0) uniq 20364 t 54.9
+cons (0, 4, 2, 1) uniq 55472 t 58.2
+cons (0, 4, 3, 0) uniq 20364 t 61.9
+cons (0, 5, 1, 1) uniq 24416 t 65.5
+cons (0, 5, 2, 0) uniq 13128 t 69.3
+cons (0, 6, 1, 0) uniq 5096 t 73.3
+cons (0, 7, 0, 0) uniq 1044 t 77.8
+cons (1, 0, 3, 3) uniq 69320 t 81.0
+cons (1, 0, 4, 2) uniq 55472 t 84.2
+cons (1, 0, 5, 1) uniq 24416 t 87.6
+cons (1, 0, 6, 0) uniq 5096 t 91.7
+cons (1, 1, 3, 2) uniq 199040 t 94.7
+cons (1, 1, 4, 1) uniq 105536 t 97.9
+cons (1, 1, 5, 0) uniq 24416 t 101.5
+cons (1, 2, 2, 2) uniq 290304 t 104.7
+cons (1, 2, 3, 1) uniq 199040 t 107.6
+cons (1, 2, 4, 0) uniq 55472 t 111.0
+cons (1, 3, 2, 1) uniq 199040 t 114.2
+cons (1, 3, 3, 0) uniq 71552 t 117.5
+cons (1, 4, 1, 1) uniq 105536 t 120.5
+cons (1, 4, 2, 0) uniq 55472 t 123.8
+cons (1, 5, 1, 0) uniq 24416 t 127.4
+cons (1, 6, 0, 0) uniq 5096 t 131.4
+cons (2, 0, 3, 2) uniq 104160 t 134.5
+cons (2, 0, 4, 1) uniq 55472 t 137.8
+cons (2, 0, 5, 0) uniq 13128 t 141.6
+cons (2, 1, 2, 2) uniq 290304 t 144.6
+cons (2, 1, 3, 1) uniq 199040 t 147.5
+cons (2, 1, 4, 0) uniq 55472 t 150.9
+cons (2, 2, 2, 1) uniq 290304 t 154.1
+cons (2, 2, 3, 0) uniq 104160 t 157.2
+cons (2, 3, 1, 1) uniq 199040 t 160.2
+cons (2, 3, 2, 0) uniq 104160 t 163.3
+cons (2, 4, 1, 0) uniq 55472 t 166.5
+cons (2, 5, 0, 0) uniq 13128 t 170.4
+cons (3, 0, 2, 2) uniq 104160 t 173.5
+cons (3, 0, 3, 1) uniq 71552 t 176.8
+cons (3, 0, 4, 0) uniq 20364 t 180.4
+cons (3, 1, 2, 1) uniq 199040 t 183.4
+cons (3, 1, 3, 0) uniq 71552 t 186.6
+cons (3, 2, 1, 1) uniq 199040 t 189.6
+cons (3, 2, 2, 0) uniq 104160 t 192.7
+cons (3, 3, 1, 0) uniq 71552 t 195.9
+cons (3, 4, 0, 0) uniq 20364 t 199.5
+cons (4, 0, 2, 1) uniq 55472 t 202.8
+cons (4, 0, 3, 0) uniq 20364 t 206.4
+cons (4, 1, 1, 1) uniq 105536 t 209.5
+cons (4, 1, 2, 0) uniq 55472 t 212.7
+cons (4, 2, 1, 0) uniq 55472 t 216.1
+cons (4, 3, 0, 0) uniq 20364 t 219.7
+cons (5, 0, 1, 1) uniq 24416 t 223.4
+cons (5, 0, 2, 0) uniq 13128 t 227.1
+cons (5, 1, 1, 0) uniq 24416 t 230.6
+cons (5, 2, 0, 0) uniq 13128 t 234.2
+cons (6, 0, 1, 0) uniq 5096 t 238.2
+cons (6, 1, 0, 0) uniq 5096 t 242.2
+cons (7, 0, 0, 0) uniq 1044 t 247.0
+total constraints 4916144
+BUILD PASS
+rule feasible, weight 2030043136 = 121/512 of 2^33, selected 50196
+(0, 0, 3, 3) |S| 1408 need 69320 rule_cost 655360 dual_bound 655360.0 gap 0.0 t 0.5
+(0, 0, 4, 2) |S| 1144 need 55472 rule_cost 983040 dual_bound 983040.0 gap 0.0 t 0.5
+(0, 0, 5, 1) |S| 544 need 24416 rule_cost 393216 dual_bound 393216.0 gap 0.0 t 0.4
+(0, 0, 6, 0) |S| 156 need 6140 rule_cost 65536 dual_bound 65536.0 gap 0.0 t 0.4
+(0, 1, 3, 2) |S| 3568 need 199040 rule_cost 7864320 dual_bound 7864320.0 gap 0.0 t 0.5
+(0, 1, 4, 1) |S| 1992 need 105536 rule_cost 3932160 dual_bound 3932160.0 gap 0.0 t 0.4
+(0, 1, 5, 0) |S| 544 need 24416 rule_cost 786432 dual_bound 786432.0 gap 0.0 t 0.5
+(0, 2, 2, 2) |S| 5120 need 290304 rule_cost 11796480 dual_bound 11796480.0 gap 0.0 t 0.7
+(0, 2, 3, 1) |S| 3568 need 199040 rule_cost 15728640 dual_bound 15728640.0 gap 0.0 t 0.5
+(0, 2, 4, 0) |S| 1144 need 55472 rule_cost 3932160 dual_bound 3932160.0 gap 0.0 t 0.4
+(0, 3, 2, 1) |S| 3568 need 199040 rule_cost 31457280 dual_bound 31457280.0 gap 0.0 t 0.5
+(0, 3, 3, 0) |S| 1408 need 71552 rule_cost 10485760 dual_bound 10485760.0 gap 0.0 t 0.4
+(0, 4, 1, 1) |S| 1992 need 105536 rule_cost 15728640 dual_bound 15728640.0 gap 0.0 t 0.4
+(0, 4, 2, 0) |S| 1144 need 55472 rule_cost 15728640 dual_bound 15728640.0 gap 0.0 t 0.4
+(0, 5, 1, 0) |S| 544 need 24416 rule_cost 12582912 dual_bound 12582912.0 gap 0.0 t 0.4
+(0, 6, 0, 0) |S| 156 need 6140 rule_cost 2097152 dual_bound 2097152.0 gap 0.0 t 0.4
+(1, 0, 3, 2) |S| 3568 need 0, cost 0: optimal
+(1, 0, 4, 1) |S| 1992 need 0, cost 0: optimal
+(1, 0, 5, 0) |S| 544 need 0, cost 0: optimal
+(1, 1, 2, 2) |S| 9344 need 0, cost 0: optimal
+(1, 1, 3, 1) |S| 6528 need 0, cost 0: optimal
+(1, 1, 4, 0) |S| 1992 need 0, cost 0: optimal
+(1, 2, 2, 1) |S| 9344 need 0, cost 0: optimal
+(1, 2, 3, 0) |S| 3568 need 0, cost 0: optimal
+(1, 3, 1, 1) |S| 6528 need 0, cost 0: optimal
+(1, 3, 2, 0) |S| 3568 need 0, cost 0: optimal
+(1, 4, 1, 0) |S| 1992 need 0, cost 0: optimal
+(1, 5, 0, 0) |S| 544 need 0, cost 0: optimal
+(2, 0, 2, 2) |S| 5120 need 150576 rule_cost 14745600 dual_bound 14745600.0 gap 0.0 t 0.6
+(2, 0, 3, 1) |S| 3568 need 135760 rule_cost 19660800 dual_bound 19660800.0 gap 0.0 t 0.6
+(2, 0, 4, 0) |S| 1144 need 42964 rule_cost 4915200 dual_bound 4915200.0 gap 0.0 t 0.4
+(2, 1, 2, 1) |S| 9344 need 471552 rule_cost 117964800 dual_bound 117964800.0 gap 0.6269037382496538 t 60.8
+(2, 1, 3, 0) |S| 3568 need 135760 rule_cost 39321600 dual_bound 39321600.0 gap 0.0 t 0.4
+(2, 2, 1, 1) |S| 9344 need 283136 rule_cost 117964800 dual_bound 117964800.0 gap 0.0 t 3.0
+(2, 2, 2, 0) |S| 5120 need 198016 rule_cost 117964800 dual_bound 117964800.0 gap 0.0 t 0.5
+(2, 3, 1, 0) |S| 3568 need 166224 rule_cost 157286400 dual_bound 157286400.0 gap 0.0 t 1.2
+(2, 4, 0, 0) |S| 1144 need 34108 rule_cost 39321600 dual_bound 39321600.0 gap 0.0 t 0.4
+(3, 0, 2, 1) |S| 3568 need 61440 rule_cost 47185920 dual_bound 47185920.0 gap 0.0 t 0.5
+(3, 0, 3, 0) |S| 1408 need 16384 rule_cost 15728640 dual_bound 15728640.0 gap 0.0 t 0.4
+(3, 1, 1, 1) |S| 6528 need 73728 rule_cost 94371840 dual_bound 94371840.0 gap 0.0 t 1.5
+(3, 1, 2, 0) |S| 3568 need 49152 rule_cost 94371840 dual_bound 94371840.0 gap 0.0 t 0.4
+(3, 2, 1, 0) |S| 3568 need 61440 rule_cost 188743680 dual_bound 188743680.0 gap 0.0 t 0.8
+(3, 3, 0, 0) |S| 1408 need 12288 rule_cost 62914560 dual_bound 62914560.0 gap 0.0 t 0.4
+(4, 0, 1, 1) |S| 1992 need 54112 rule_cost 78643200 dual_bound 78643200.0 gap 0.0 t 0.4
+(4, 0, 2, 0) |S| 1144 need 42980 rule_cost 78643200 dual_bound 78643200.0 gap 0.0 t 0.4
+(4, 1, 1, 0) |S| 1992 need 83808 rule_cost 314572800 dual_bound 314572800.0 gap 0.0 t 0.9
+(4, 2, 0, 0) |S| 1144 need 34116 rule_cost 157286400 dual_bound 157286400.0 gap 0.0 t 0.4
+(5, 0, 1, 0) |S| 544 need 0, cost 0: optimal
+(5, 1, 0, 0) |S| 544 need 0, cost 0: optimal
+(6, 0, 0, 0) |S| 156 need 11236 rule_cost 134217728 dual_bound 134217728.0 gap 0.0 t 0.4
+OPTIMALITY PASS: all 50 compositions, dual bound >= rule cost
+selected fractions by a: ['1', '0', '5/16', '3/16', '5/16', '0', '1']
+density D = 121/512 = 0.236328125
+comp (0, 0, 4, 3) min score 7
+comp (0, 0, 5, 2) min score 7
+comp (0, 0, 6, 1) min score 7
+comp (0, 0, 7, 0) min score 7
+comp (0, 1, 3, 3) min score 7
+comp (0, 1, 4, 2) min score 7
+comp (0, 1, 5, 1) min score 7
+comp (0, 1, 6, 0) min score 7
+comp (0, 2, 3, 2) min score 7
+comp (0, 2, 4, 1) min score 7
+comp (0, 2, 5, 0) min score 7
+comp (0, 3, 2, 2) min score 7
+comp (0, 3, 3, 1) min score 7
+comp (0, 3, 4, 0) min score 7
+comp (0, 4, 2, 1) min score 7
+comp (0, 4, 3, 0) min score 7
+comp (0, 5, 1, 1) min score 7
+comp (0, 5, 2, 0) min score 7
+comp (0, 6, 1, 0) min score 7
+comp (0, 7, 0, 0) min score 7
+comp (1, 0, 3, 3) min score 1
+comp (1, 0, 4, 2) min score 1
+comp (1, 0, 5, 1) min score 1
+comp (1, 0, 6, 0) min score 1
+comp (1, 1, 3, 2) min score 1
+comp (1, 1, 4, 1) min score 1
+comp (1, 1, 5, 0) min score 1
+comp (1, 2, 2, 2) min score 1
+comp (1, 2, 3, 1) min score 1
+comp (1, 2, 4, 0) min score 1
+comp (1, 3, 2, 1) min score 1
+comp (1, 3, 3, 0) min score 1
+comp (1, 4, 1, 1) min score 1
+comp (1, 4, 2, 0) min score 1
+comp (1, 5, 1, 0) min score 1
+comp (1, 6, 0, 0) min score 1
+comp (2, 0, 3, 2) min score 1
+comp (2, 0, 4, 1) min score 1
+comp (2, 0, 5, 0) min score 1
+comp (2, 1, 2, 2) min score 1
+comp (2, 1, 3, 1) min score 1
+comp (2, 1, 4, 0) min score 1
+comp (2, 2, 2, 1) min score 1
+comp (2, 2, 3, 0) min score 1
+comp (2, 3, 1, 1) min score 1
+comp (2, 3, 2, 0) min score 1
+comp (2, 4, 1, 0) min score 1
+comp (2, 5, 0, 0) min score 1
+comp (3, 0, 2, 2) min score 1
+comp (3, 0, 3, 1) min score 1
+comp (3, 0, 4, 0) min score 1
+comp (3, 1, 2, 1) min score 1
+comp (3, 1, 3, 0) min score 1
+comp (3, 2, 1, 1) min score 1
+comp (3, 2, 2, 0) min score 1
+comp (3, 3, 1, 0) min score 1
+comp (3, 4, 0, 0) min score 1
+comp (4, 0, 2, 1) min score 1
+comp (4, 0, 3, 0) min score 1
+comp (4, 1, 1, 1) min score 1
+comp (4, 1, 2, 0) min score 1
+comp (4, 2, 1, 0) min score 1
+comp (4, 3, 0, 0) min score 1
+comp (5, 0, 1, 1) min score 1
+comp (5, 0, 2, 0) min score 1
+comp (5, 1, 1, 0) min score 1
+comp (5, 2, 0, 0) min score 1
+comp (6, 0, 1, 0) min score 1
+comp (6, 1, 0, 0) min score 1
+comp (7, 0, 0, 0) min score 7
+patterns checked 146800640
+DIRECT VERIFY PASS
+selected types 50196 min sole-coverer count 7
+removed type 0 uncovered constraints 10
+removed type 1 uncovered constraints 24
+removed type 2 uncovered constraints 24
+perturbed a=3 parity: weight 2030043136 uncovered 0
+Traceback (most recent call last):
+  File "/tmp/clean-712-localopt/code/negative_controls.py", line 63, in <module>
+    assert int((sc < 1).sum()) >= 1
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+NOTE: the negative-control failure above was in an earlier version of
+code/negative_controls.py (parity-perturbed a=3 rule, which in fact also
+covers).  With the shipped const-only a=4/a=2 perturbation, rerun in the
+same clean copy:
+selected types 50196 min sole-coverer count 7
+removed type 0 uncovered constraints 10
+removed type 1 uncovered constraints 24
+removed type 2 uncovered constraints 24
+perturbed const-only a=4/2: weight 1275068416 uncovered 1095232
+NEGATIVE CONTROLS PASS

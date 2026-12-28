@@ -1,0 +1,100 @@
+(0, 0, 3, 3) |S| 1408 need 69320 curcost 655360
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 655360.0 gap 0.0 dual 655360.0 t 0.6
+(0, 0, 4, 2) |S| 1144 need 55472 curcost 983040
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 983040.0 gap 0.0 dual 983040.0 t 0.5
+(0, 0, 5, 1) |S| 544 need 24416 curcost 393216
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 393216.0 gap 0.0 dual 393216.0 t 0.5
+(0, 0, 6, 0) |S| 156 need 6140 curcost 65536
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 65536.0 gap 0.0 dual 65536.0 t 0.4
+(0, 1, 3, 2) |S| 3568 need 199040 curcost 7864320
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 7864320.0 gap 0.0 dual 7864320.0 t 0.5
+(0, 1, 4, 1) |S| 1992 need 105536 curcost 3932160
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 3932160.0 gap 0.0 dual 3932160.0 t 0.4
+(0, 1, 5, 0) |S| 544 need 24416 curcost 786432
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 786432.0 gap 0.0 dual 786432.0 t 0.4
+(0, 2, 2, 2) |S| 5120 need 290304 curcost 11796480
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 11796480.0 gap 0.0 dual 11796480.0 t 0.6
+(0, 2, 3, 1) |S| 3568 need 199040 curcost 15728640
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 15728640.0 gap 0.0 dual 15728640.0 t 0.6
+(0, 2, 4, 0) |S| 1144 need 55472 curcost 3932160
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 3932160.0 gap 0.0 dual 3932160.0 t 0.4
+(0, 3, 2, 1) |S| 3568 need 199040 curcost 31457280
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 31457280.0 gap 0.0 dual 31457280.0 t 0.5
+(0, 3, 3, 0) |S| 1408 need 71552 curcost 10485760
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 10485760.0 gap 0.0 dual 10485760.0 t 0.4
+(0, 4, 1, 1) |S| 1992 need 105536 curcost 15728640
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 15728640.0 gap 0.0 dual 15728640.0 t 0.5
+(0, 4, 2, 0) |S| 1144 need 55472 curcost 15728640
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 15728640.0 gap 0.0 dual 15728640.0 t 0.5
+(0, 5, 1, 0) |S| 544 need 24416 curcost 12582912
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 12582912.0 gap 0.0 dual 12582912.0 t 0.5
+(0, 6, 0, 0) |S| 156 need 6140 curcost 2097152
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 2097152.0 gap 0.0 dual 2097152.0 t 0.4
+(1, 0, 3, 2) |S| 3568 need 0 curcost 0
+  need0 optimal 0
+(1, 0, 4, 1) |S| 1992 need 0 curcost 0
+  need0 optimal 0
+(1, 0, 5, 0) |S| 544 need 0 curcost 0
+  need0 optimal 0
+(1, 1, 2, 2) |S| 9344 need 0 curcost 0
+  need0 optimal 0
+(1, 1, 3, 1) |S| 6528 need 0 curcost 0
+  need0 optimal 0
+(1, 1, 4, 0) |S| 1992 need 0 curcost 0
+  need0 optimal 0
+(1, 2, 2, 1) |S| 9344 need 0 curcost 0
+  need0 optimal 0
+(1, 2, 3, 0) |S| 3568 need 0 curcost 0
+  need0 optimal 0
+(1, 3, 1, 1) |S| 6528 need 0 curcost 0
+  need0 optimal 0
+(1, 3, 2, 0) |S| 3568 need 0 curcost 0
+  need0 optimal 0
+(1, 4, 1, 0) |S| 1992 need 0 curcost 0
+  need0 optimal 0
+(1, 5, 0, 0) |S| 544 need 0 curcost 0
+  need0 optimal 0
+(2, 0, 2, 2) |S| 5120 need 150576 curcost 14745600
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 14745600.0 gap 0.0 dual 14745600.0 t 0.6
+(2, 0, 3, 1) |S| 3568 need 135760 curcost 19660800
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 19660800.0 gap 0.0 dual 19660800.0 t 0.6
+(2, 0, 4, 0) |S| 1144 need 42964 curcost 4915200
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 4915200.0 gap 0.0 dual 4915200.0 t 0.4
+(2, 1, 2, 1) |S| 9344 need 471552 curcost 117964800
+  status 1 Time limit reached. (HiGHS Status 13: Time limit reached) obj 314104320.0 gap 0.624440695371525 dual 117964800.0 t 90.7
+(2, 1, 3, 0) |S| 3568 need 135760 curcost 39321600
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 39321600.0 gap 0.0 dual 39321600.0 t 0.5
+(2, 2, 1, 1) |S| 9344 need 283136 curcost 117964800
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 117964800.0 gap 0.0 dual 117964800.0 t 3.5
+(2, 2, 2, 0) |S| 5120 need 198016 curcost 117964800
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 117964800.0 gap 0.0 dual 117964800.0 t 0.5
+(2, 3, 1, 0) |S| 3568 need 166224 curcost 157286400
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 157286400.0 gap 0.0 dual 157286400.0 t 1.3
+(2, 4, 0, 0) |S| 1144 need 34108 curcost 39321600
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 39321600.0 gap 0.0 dual 39321600.0 t 0.4
+(3, 0, 2, 1) |S| 3568 need 61440 curcost 47185920
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 47185920.0 gap 0.0 dual 47185920.0 t 0.5
+(3, 0, 3, 0) |S| 1408 need 16384 curcost 15728640
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 15728640.0 gap 0.0 dual 15728640.0 t 0.4
+(3, 1, 1, 1) |S| 6528 need 73728 curcost 94371840
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 94371840.0 gap 0.0 dual 94371840.0 t 1.6
+(3, 1, 2, 0) |S| 3568 need 49152 curcost 94371840
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 94371840.0 gap 0.0 dual 94371840.0 t 0.4
+(3, 2, 1, 0) |S| 3568 need 61440 curcost 188743680
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 188743680.0 gap 0.0 dual 188743680.0 t 0.9
+(3, 3, 0, 0) |S| 1408 need 12288 curcost 62914560
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 62914560.0 gap 0.0 dual 62914560.0 t 0.4
+(4, 0, 1, 1) |S| 1992 need 54112 curcost 78643200
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 78643200.0 gap 0.0 dual 78643200.0 t 0.4
+(4, 0, 2, 0) |S| 1144 need 42980 curcost 78643200
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 78643200.0 gap 0.0 dual 78643200.0 t 0.4
+(4, 1, 1, 0) |S| 1992 need 83808 curcost 314572800
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 314572800.0 gap 0.0 dual 314572800.0 t 0.9
+(4, 2, 0, 0) |S| 1144 need 34116 curcost 157286400
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 157286400.0 gap 0.0 dual 157286400.0 t 0.5
+(5, 0, 1, 0) |S| 544 need 0 curcost 0
+  need0 optimal 0
+(5, 1, 0, 0) |S| 544 need 0 curcost 0
+  need0 optimal 0
+(6, 0, 0, 0) |S| 156 need 11236 curcost 134217728
+  status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal) obj 134217728.0 gap 0.0 dual 134217728.0 t 0.4
